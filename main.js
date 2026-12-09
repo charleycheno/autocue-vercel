@@ -54,7 +54,7 @@ filesInput.onchange = function() {
 start.onclick = function() {
 
   let timer = document.createElement("span")
-  timer.innerHTML = 5
+  timer.innerHTML = 10
   timer.style.fontSize = "100px"
   timer.style.fontWeight = "bold"
 
@@ -63,7 +63,7 @@ start.onclick = function() {
   message.style.fontSize = "80px"
   message.style.fontWeight = "bold"
 
-  let count = 5
+  let count = 10
 
   var interval = setInterval(function() {
     timer.innerHTML = -- count;
