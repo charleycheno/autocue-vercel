@@ -63,7 +63,7 @@ start.onclick = function() {
   message.style.fontSize = "80px"
   message.style.fontWeight = "bold"
 
-  let count = 10
+  let count = 1
 
   var interval = setInterval(function() {
     timer.innerHTML = -- count;
