@@ -26,7 +26,7 @@ let scrollDuration = document.getElementById("scrollDuration")
 
 input.value = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In eu pretium quam, nec faucibus enim. Maecenas tincidunt porttitor mi a placerat. Quisque eu feugiat diam, non consectetur felis. Nam a justo purus. Integer augue mauris, lacinia id ipsum in, convallis iaculis arcu. In sed nunc ac urna malesuada mollis nec vitae turpis. Aliquam erat volutpat. Nam quis ligula nisl. Fusce elementum, nulla dapibus faucibus pulvinar, orci purus commodo lectus, mattis maximus neque dui sit amet lectus. In faucibus faucibus ligula, sed consectetur magna aliquam eu. Nulla facilisi. Nam et dui lobortis, faucibus felis et, luctus tortor. Phasellus justo odio, interdum."
 
-scrollDuration.value = 1
+scrollDuration.value = 10
 
 let filesInput = document.getElementById("fileInput");
 let textArea = document.getElementById("input");
@@ -54,7 +54,7 @@ filesInput.onchange = function() {
 start.onclick = function() {
 
   let timer = document.createElement("span")
-  timer.innerHTML = 10
+  timer.innerHTML = 1
   timer.style.fontSize = "100px"
   timer.style.fontWeight = "bold"
 
